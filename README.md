@@ -1,5 +1,8 @@
 # Ansible DigitalOcean Provisioning Project
 
+> [!WARNING]
+> This is a mirror
+
 ## Short Description
 This repository provides an **Ansible-based automation setup** for provisioning and configuring secure web servers on DigitalOcean. It includes dynamic inventory, droplet provisioning, NGINX deployment, SSH hardening, firewall setup, automated updates, and health validation—all modularized into roles.
 
